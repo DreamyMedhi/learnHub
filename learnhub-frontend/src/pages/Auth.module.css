@@ -1,0 +1,42 @@
+.page {
+  min-height: 100vh; display: flex;
+  align-items: center; justify-content: center;
+  background: var(--bg);
+}
+.card {
+  width: 400px; background: var(--white);
+  border: 1.5px solid var(--border); border-radius: var(--radius);
+  padding: 36px; box-shadow: 0 2px 20px rgba(0,0,0,0.07);
+}
+.logoWrap { text-align: center; margin-bottom: 28px; }
+.logoIcon {
+  width: 46px; height: 46px; background: var(--text);
+  border-radius: 12px; display: flex; align-items: center;
+  justify-content: center; font-size: 24px; margin: 0 auto 14px; color: #fff;
+}
+.logoWrap h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.03em; color: var(--text); }
+.logoWrap p { color: var(--text-3); font-size: 14px; margin-top: 5px; }
+
+.group { margin-bottom: 14px; }
+.group label { display: block; font-size: 13px; font-weight: 600; color: var(--text-2); margin-bottom: 6px; }
+.group input, .group select {
+  width: 100%; background: var(--bg);
+  border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+  padding: 10px 13px; color: var(--text); font-size: 14px; outline: none;
+  transition: border-color 0.12s;
+}
+.group input:focus, .group select:focus { border-color: var(--text); background: var(--white); }
+.group select option { background: var(--white); }
+
+.error { color: #7a1a1a; font-size: 13px; margin-bottom: 8px; text-align: center; background: #fcd9d9; padding: 8px 12px; border-radius: var(--radius-sm); }
+
+.toggle { text-align: center; margin-top: 18px; font-size: 13px; color: var(--text-3); }
+.toggle span { color: var(--text); cursor: pointer; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+.demo {
+  margin-top: 18px; padding: 13px 14px;
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 12px; color: var(--text-3); line-height: 1.9;
+}
+.demo strong { color: var(--text-2); font-weight: 600; }

@@ -1,0 +1,54 @@
+.app { display: flex; min-height: 100vh; }
+
+.sidebar {
+  width: 220px; background: var(--white);
+  border-right: 1.5px solid var(--border);
+  padding: 0; display: flex; flex-direction: column;
+  position: fixed; top: 0; left: 0; bottom: 0; z-index: 100;
+}
+
+.logo {
+  padding: 18px 16px;
+  display: flex; align-items: center; gap: 10px;
+  border-bottom: 1.5px solid var(--border);
+}
+.logoIcon {
+  width: 32px; height: 32px; background: var(--text);
+  border-radius: 8px; display: flex; align-items: center;
+  justify-content: center; font-size: 16px; flex-shrink: 0;
+  color: #fff; font-weight: 700;
+}
+.logoText { font-size: 15px; font-weight: 700; color: var(--text); letter-spacing: -0.02em; }
+.logoSub { font-size: 11px; color: var(--text-3); margin-top: 1px; }
+
+.nav { flex: 1; padding: 10px 8px; }
+.navSection { font-size: 10px; font-weight: 700; color: var(--text-4); text-transform: uppercase; letter-spacing: 0.08em; padding: 14px 8px 6px; }
+.navItem {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 10px; border-radius: var(--radius-sm);
+  color: var(--text-3); font-size: 13px; font-weight: 500;
+  transition: all 0.12s; margin-bottom: 2px; cursor: pointer;
+}
+.navItem:hover { background: var(--bg); color: var(--text-2); }
+.navItem.active { background: #e8e6de; color: var(--text); font-weight: 600; }
+.navDot { width: 7px; height: 7px; border-radius: 50%; background: #c8c5bc; flex-shrink: 0; }
+.navItem.active .navDot { background: var(--text); }
+
+.userBlock {
+  margin: 10px; padding: 11px 12px;
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; gap: 9px;
+  cursor: pointer; transition: background 0.12s;
+}
+.userBlock:hover { background: #e8e6de; }
+.userInfo { flex: 1; min-width: 0; }
+.userName { font-size: 13px; font-weight: 600; color: var(--text); }
+.userRole { font-size: 11px; color: var(--text-3); font-weight: 500; text-transform: capitalize; }
+
+.main { margin-left: 220px; flex: 1; min-height: 100vh; }
+
+@media (max-width: 768px) {
+  .sidebar { display: none; }
+  .main { margin-left: 0; }
+}
